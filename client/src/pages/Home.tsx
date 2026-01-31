@@ -2,7 +2,7 @@ import { Navigation } from "@/components/Navigation";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { 
-  LayerGroup, 
+  Layers, 
   Code, 
   Rocket, 
   ArrowRight
@@ -73,7 +73,7 @@ export default function Home() {
           {/* UI/UX */}
           <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
             <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
-              <span className="text-white"><Rocket className="w-8 h-8" /></span>
+              <span className="text-white"><Layers className="w-8 h-8" /></span>
             </div>
             <h3 className="text-2xl font-bold mb-4">UI / UX Design</h3>
             <p className="text-slate-400 leading-relaxed text-lg">
