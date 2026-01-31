@@ -2,10 +2,8 @@ import { Navigation } from "@/components/Navigation";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { 
-  CheckCircle2, 
-  MonitorSmartphone, 
-  Building2, 
-  UserCircle2, 
+  LayerGroup, 
+  Code, 
   Rocket, 
   ArrowRight
 } from "lucide-react";
@@ -17,213 +15,125 @@ export default function Home() {
     el?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const scrollToServices = () => {
+    const el = document.getElementById("services");
+    el?.scrollIntoView({ behavior: "smooth" });
+  };
+
   return (
-    <div className="min-h-screen bg-[#f5f7fa] font-sans selection:bg-[#1e3a8a] selection:text-white" id="top">
+    <div className="min-h-screen bg-[#0a0a0a] font-sans selection:bg-[#6366f1] selection:text-white text-white" id="top">
       <Navigation />
 
       {/* Hero Section */}
-      <header className="relative bg-[#0b1c2d] text-white pt-40 pb-24 md:pt-48 md:pb-32 overflow-hidden">
-        {/* Background Pattern */}
-        <div className="absolute inset-0 z-0 opacity-10">
-          <svg className="h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <path d="M0 100 C 20 0 50 0 100 100 Z" fill="white" />
-          </svg>
+      <header className="min-h-screen flex flex-col justify-center items-center text-center px-4 relative overflow-hidden">
+        <div className="absolute inset-0 z-0 opacity-20 pointer-events-none">
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#6366f1]/20 rounded-full blur-[120px]"></div>
+          <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-[#a855f7]/10 rounded-full blur-[100px]"></div>
         </div>
         
-        <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
+        <div className="container mx-auto relative z-10">
           <div className="max-w-4xl mx-auto space-y-8 animate-in fade-in zoom-in duration-700 slide-in-from-bottom-4">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight md:leading-tight">
-              Sites profissionais que transformam <span className="text-blue-400">presença digital</span> em resultados reais
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[1.1] md:leading-[1.1]">
+              A Revolução <br />
+              <span className="bg-gradient-to-r from-[#6366f1] via-[#ec4899] to-[#a855f7] bg-clip-text text-fill-transparent text-transparent">Digital</span>
             </h1>
-            <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
-              Na Almeida & Moraes, desenvolvemos websites estratégicos para pessoas e empresas que querem crescer, vender mais e se posicionar com autoridade no digital.
+            <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
+              Criamos experiências digitais premium que posicionam sua marca no topo.
             </p>
             
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
               <Button 
                 size="lg" 
                 onClick={scrollToContact}
-                className="w-full sm:w-auto text-lg h-14 px-8 bg-[#1e3a8a] hover:bg-[#162d6b] text-white rounded-xl shadow-lg shadow-blue-900/30 hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
+                className="w-full sm:w-auto text-lg h-14 px-10 bg-white hover:bg-white/90 text-black rounded-full transition-all duration-300 hover:scale-105 active:scale-95"
               >
-                Solicitar Orçamento
+                Começar Projeto
               </Button>
               <Button 
                 variant="outline" 
                 size="lg"
-                onClick={scrollToContact} 
-                className="w-full sm:w-auto text-lg h-14 px-8 border-2 border-white/20 bg-transparent text-white hover:bg-white hover:text-[#0b1c2d] rounded-xl hover:shadow-lg hover:-translate-y-1 transition-all duration-300 backdrop-blur-sm"
+                onClick={scrollToServices} 
+                className="w-full sm:w-auto text-lg h-14 px-10 border-white/10 bg-white/5 text-white hover:bg-white/10 rounded-full transition-all duration-300 backdrop-blur-sm"
               >
-                Falar com um Especialista
+                Ver Serviços
               </Button>
             </div>
           </div>
         </div>
       </header>
 
-      {/* About Section */}
-      <section id="sobre" className="py-20 md:py-32">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="max-w-3xl mx-auto text-center space-y-6">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b1c2d]">Sobre a Almeida & Moraes</h2>
-            <div className="w-20 h-1.5 bg-[#1e3a8a] mx-auto rounded-full"></div>
-            <p className="text-lg text-gray-600 leading-relaxed">
-              A Almeida & Moraes é especializada na criação de sites profissionais, unindo design moderno, tecnologia e estratégia para entregar soluções digitais de alto impacto.
-              Trabalhamos com pessoas, marcas e empresas de todos os portes, desenvolvendo projetos que vão além da estética — criamos presença digital sólida, transmitimos credibilidade e geramos oportunidades reais de negócio.
-            </p>
-          </div>
+      {/* Services Section */}
+      <section id="services" className="py-24 md:py-32 px-[10%]">
+        <div className="text-center mb-16 space-y-4">
+          <h2 className="text-4xl md:text-5xl font-bold">O que fazemos</h2>
+          <div className="w-20 h-1 bg-gradient-to-r from-[#6366f1] to-[#a855f7] mx-auto rounded-full"></div>
         </div>
-      </section>
 
-      {/* Solutions Section */}
-      <section id="solucoes" className="py-20 bg-white">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b1c2d] mb-4">Nossas Soluções</h2>
-            <p className="text-gray-500 max-w-2xl mx-auto">
-              Desenvolvemos a solução ideal para o seu momento de negócio.
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {/* UI/UX */}
+          <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
+            <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
+              <span className="text-white"><Rocket className="w-8 h-8" /></span>
+            </div>
+            <h3 className="text-2xl font-bold mb-4">UI / UX Design</h3>
+            <p className="text-slate-400 leading-relaxed text-lg">
+              Interfaces modernas focadas em conversão.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {/* Card 1 */}
-            <div className="group bg-gray-50 rounded-2xl p-8 hover:bg-white border border-gray-100 hover:border-[#1e3a8a]/20 shadow-sm hover:shadow-xl transition-all duration-300">
-              <div className="w-14 h-14 bg-blue-100 text-[#1e3a8a] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <MonitorSmartphone className="w-7 h-7" />
-              </div>
-              <h3 className="text-xl font-bold text-[#0b1c2d] mb-3 group-hover:text-[#1e3a8a] transition-colors">Criação de Sites Profissionais</h3>
-              <p className="text-gray-600 leading-relaxed">
-                Sites modernos, responsivos e personalizados para destacar sua marca e atrair clientes.
-              </p>
+          {/* Web Dev */}
+          <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
+            <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
+              <Code className="w-8 h-8 text-white" />
             </div>
-
-            {/* Card 2 */}
-            <div className="group bg-gray-50 rounded-2xl p-8 hover:bg-white border border-gray-100 hover:border-[#1e3a8a]/20 shadow-sm hover:shadow-xl transition-all duration-300">
-              <div className="w-14 h-14 bg-blue-100 text-[#1e3a8a] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Building2 className="w-7 h-7" />
-              </div>
-              <h3 className="text-xl font-bold text-[#0b1c2d] mb-3 group-hover:text-[#1e3a8a] transition-colors">Sites para Empresas</h3>
-              <p className="text-gray-600 leading-relaxed">
-                Plataformas institucionais com foco em autoridade, posicionamento de mercado e geração de oportunidades.
-              </p>
-            </div>
-
-            {/* Card 3 */}
-            <div className="group bg-gray-50 rounded-2xl p-8 hover:bg-white border border-gray-100 hover:border-[#1e3a8a]/20 shadow-sm hover:shadow-xl transition-all duration-300">
-              <div className="w-14 h-14 bg-blue-100 text-[#1e3a8a] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <UserCircle2 className="w-7 h-7" />
-              </div>
-              <h3 className="text-xl font-bold text-[#0b1c2d] mb-3 group-hover:text-[#1e3a8a] transition-colors">Sites Pessoais e Portfólios</h3>
-              <p className="text-gray-600 leading-relaxed">
-                Ideal para profissionais que desejam fortalecer sua imagem e presença online.
-              </p>
-            </div>
-
-            {/* Card 4 */}
-            <div className="group bg-gray-50 rounded-2xl p-8 hover:bg-white border border-gray-100 hover:border-[#1e3a8a]/20 shadow-sm hover:shadow-xl transition-all duration-300">
-              <div className="w-14 h-14 bg-blue-100 text-[#1e3a8a] rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
-                <Rocket className="w-7 h-7" />
-              </div>
-              <h3 className="text-xl font-bold text-[#0b1c2d] mb-3 group-hover:text-[#1e3a8a] transition-colors">Landing Pages Estratégicas</h3>
-              <p className="text-gray-600 leading-relaxed">
-                Páginas focadas em conversão para campanhas, lançamentos e captação de clientes.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Differentials Section */}
-      <section id="diferenciais" className="py-20 md:py-32 bg-[#0b1c2d] text-white relative overflow-hidden">
-        {/* Abstract shapes */}
-        <div className="absolute top-0 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-blue-900/20 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2"></div>
-
-        <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Por que escolher a Almeida & Moraes?</h2>
-            <div className="w-20 h-1.5 bg-blue-500 mx-auto rounded-full"></div>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
-            {[
-              "Atendimento personalizado do início ao fim",
-              "Projetos sob medida para cada cliente",
-              "Design profissional e alinhado ao mercado",
-              "Sites rápidos, seguros e adaptados para celular",
-              "Foco em resultado, não apenas em aparência",
-              "Suporte técnico dedicado pós-entrega"
-            ].map((item, index) => (
-              <div key={index} className="flex items-center gap-4 bg-white/5 backdrop-blur-sm p-6 rounded-xl border border-white/10 hover:bg-white/10 transition-colors duration-300">
-                <CheckCircle2 className="w-6 h-6 text-green-400 flex-shrink-0" />
-                <span className="text-lg font-medium">{item}</span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Authority Section */}
-      <section className="py-20 bg-white">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="max-w-4xl mx-auto text-center bg-blue-50 rounded-3xl p-10 md:p-16 border border-blue-100 shadow-sm">
-            <h2 className="text-2xl md:text-3xl font-bold text-[#0b1c2d] mb-6">
-              Transformando ideias em presença digital de alto nível
-            </h2>
-            <p className="text-lg text-gray-700 leading-relaxed mb-8">
-              Cada site desenvolvido pela Almeida & Moraes é pensado como um ativo estratégico. Não criamos apenas páginas na internet — construímos estruturas digitais que fortalecem marcas, geram confiança e abrem portas para novas oportunidades.
+            <h3 className="text-2xl font-bold mb-4">Desenvolvimento Web</h3>
+            <p className="text-slate-400 leading-relaxed text-lg">
+              Sites rápidos, profissionais e escaláveis.
             </p>
-            <Button 
-              onClick={scrollToContact} 
-              className="group text-[#1e3a8a] font-semibold hover:bg-transparent p-0 h-auto text-lg"
-              variant="ghost"
-            >
-              Vamos começar seu projeto 
-              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
+          </div>
+
+          {/* Marketing */}
+          <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
+            <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
+              <Rocket className="w-8 h-8 text-white" />
+            </div>
+            <h3 className="text-2xl font-bold mb-4">Marketing & SEO</h3>
+            <p className="text-slate-400 leading-relaxed text-lg">
+              Tráfego qualificado e crescimento contínuo.
+            </p>
           </div>
         </div>
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-20 md:py-32 bg-[#1e3a8a] relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+      <section id="contact" className="py-24 md:py-32 px-[10%] relative overflow-hidden">
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-indigo-500/5 blur-[150px] pointer-events-none"></div>
         
-        <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            {/* Left Content */}
-            <div className="text-white space-y-8">
-              <h2 className="text-3xl md:text-5xl font-bold leading-tight">
-                Pronto para ter um site profissional de verdade?
-              </h2>
-              <p className="text-xl text-blue-100 leading-relaxed">
-                Fale com a equipe da Almeida & Moraes e descubra como podemos criar um site estratégico para o seu negócio.
-              </p>
-              
-              <div className="space-y-4 pt-4">
-                <div className="flex items-center gap-4 text-blue-100">
-                  <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
-                    <CheckCircle2 className="w-6 h-6" />
-                  </div>
-                  <span className="text-lg">Orçamento sem compromisso</span>
-                </div>
-                <div className="flex items-center gap-4 text-blue-100">
-                  <div className="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
-                    <CheckCircle2 className="w-6 h-6" />
-                  </div>
-                  <span className="text-lg">Resposta em até 24 horas</span>
-                </div>
-              </div>
-            </div>
+        <div className="max-w-4xl mx-auto space-y-16 relative z-10">
+          <div className="text-center space-y-4">
+            <h2 className="text-4xl md:text-5xl font-bold">Vamos Conversar</h2>
+            <p className="text-slate-400 text-lg">Conte-nos sobre seu próximo grande projeto.</p>
+          </div>
 
-            {/* Right Form */}
-            <div className="w-full max-w-md mx-auto lg:ml-auto">
-              <ContactForm />
-            </div>
+          <div className="bg-white/5 backdrop-blur-xl rounded-[40px] p-8 md:p-12 border border-white/10 shadow-2xl">
+            <ContactForm />
           </div>
         </div>
       </section>
 
       <Footer />
+
+      {/* WhatsApp Button */}
+      <a 
+        href="https://wa.me/559984573479" 
+        target="_blank" 
+        rel="noopener noreferrer"
+        className="fixed bottom-8 right-8 w-16 h-16 bg-[#25d366] text-white rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(37,211,102,0.6)] hover:scale-110 transition-transform duration-300 z-[9999]"
+      >
+        <svg className="w-8 h-8 fill-current" viewBox="0 0 24 24">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+      </a>
     </div>
   );
 }
