@@ -58,7 +58,7 @@ export function Navigation() {
           <a
             href="#contato"
             onClick={(e) => scrollToSection(e, "#contato")}
-            className="text-sm font-bold bg-white text-[#2575fc] px-6 py-2 rounded-full hover:bg-white/90 transition-all"
+            className="text-sm font-bold bg-white text-[#2575fc] px-6 py-2 rounded-full hover:bg-white/90 transition-all hover:scale-105 active:scale-95 duration-300"
           >
             Falar Conosco
           </a>

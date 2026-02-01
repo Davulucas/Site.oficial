@@ -12,8 +12,8 @@ import { Button } from "@/components/ui/button";
 
 export default function Home() {
   const scrollToContact = () => {
-    const el = document.getElementById("contact");
-    el?.scrollIntoView({ behavior: "smooth" });
+    const el = document.getElementById("contato");
+    el?.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
   const scrollToAbout = () => {
