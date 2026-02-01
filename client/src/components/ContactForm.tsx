@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { insertContactInquirySchema } from "@shared/schema";
@@ -17,7 +18,7 @@ import { Button } from "@/components/ui/button";
 import { Loader2, Send } from "lucide-react";
 
 export function ContactForm() {
-  const mutation = useSubmitContact();
+  const [isSubmitting, setIsSubmitting] = useState(false);
   
   const form = useForm<InsertContactInquiry>({
     resolver: zodResolver(insertContactInquirySchema),
@@ -29,12 +30,24 @@ export function ContactForm() {
     },
   });
 
-  const onSubmit = (data: InsertContactInquiry) => {
-    mutation.mutate(data, {
-      onSuccess: () => {
+  const onSubmit = async (data: InsertContactInquiry) => {
+    try {
+      const response = await fetch("https://formspree.io/f/xwvbgpdj", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          "Accept": "application/json"
+        },
+        body: JSON.stringify(data)
+      });
+      
+      if (response.ok) {
         form.reset();
-      },
-    });
+        // You might want to show a success toast here
+      }
+    } catch (error) {
+      console.error("Form submission error:", error);
+    }
   };
 
   return (
@@ -124,10 +137,10 @@ export function ContactForm() {
 
           <Button 
             type="submit" 
-            disabled={mutation.isPending}
+            disabled={form.formState.isSubmitting}
             className="w-full h-14 text-base font-semibold bg-[#1e3a8a] hover:bg-[#162d6b] text-white rounded-xl shadow-lg shadow-blue-900/20 hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200"
           >
-            {mutation.isPending ? (
+            {form.formState.isSubmitting ? (
               <>
                 <Loader2 className="mr-2 h-5 w-5 animate-spin" />
                 Enviando...
