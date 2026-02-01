@@ -26,34 +26,41 @@ export function Navigation() {
   return (
     <nav
       className={cn(
-        "fixed top-0 left-0 right-0 z-[1000] transition-all duration-300 border-b border-transparent",
-        isScrolled ? "bg-black/60 backdrop-blur-xl border-white/10 py-4 px-[8%]" : "bg-transparent py-8 px-[8%]"
+        "fixed top-0 left-0 right-0 z-[1000] transition-all duration-300",
+        isScrolled ? "bg-[#0f0f14]/80 backdrop-blur-xl border-b border-white/10 py-4" : "bg-transparent py-6"
       )}
     >
-      <div className="container mx-auto flex items-center justify-between px-0">
+      <div className="container mx-auto flex items-center justify-between px-4">
         <a 
           href="#" 
           onClick={(e) => scrollToSection(e, '#top')}
-          className="text-2xl font-black tracking-tight text-white"
+          className="text-xl font-bold tracking-tight text-white"
         >
-          A&M DIGITAL
+          Agência Digital
         </a>
 
         {/* Desktop Menu */}
-        <div className="hidden md:flex items-center gap-10">
+        <div className="hidden md:flex items-center gap-8">
           <a
-            href="#services"
-            onClick={(e) => scrollToSection(e, "#services")}
-            className="text-sm font-semibold text-slate-400 hover:text-white transition-colors"
+            href="#sobre"
+            onClick={(e) => scrollToSection(e, "#sobre")}
+            className="text-sm font-medium text-slate-300 hover:text-white transition-colors"
+          >
+            Sobre
+          </a>
+          <a
+            href="#servicos"
+            onClick={(e) => scrollToSection(e, "#servicos")}
+            className="text-sm font-medium text-slate-300 hover:text-white transition-colors"
           >
             Serviços
           </a>
           <a
-            href="#contact"
-            onClick={(e) => scrollToSection(e, "#contact")}
-            className="text-sm font-semibold text-slate-400 hover:text-white transition-colors"
+            href="#contato"
+            onClick={(e) => scrollToSection(e, "#contato")}
+            className="text-sm font-bold bg-white text-[#2575fc] px-6 py-2 rounded-full hover:bg-white/90 transition-all"
           >
-            Contato
+            Falar Conosco
           </a>
         </div>
 
@@ -62,26 +69,33 @@ export function Navigation() {
           className="md:hidden text-white"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
-          {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
+          {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="absolute top-full left-0 right-0 bg-[#0a0a0a] border-b border-white/10 p-8 flex flex-col gap-6 md:hidden animate-in slide-in-from-top-4">
+        <div className="absolute top-full left-0 right-0 bg-[#0f0f14] border-b border-white/10 p-6 flex flex-col gap-4 md:hidden animate-in slide-in-from-top-2">
           <a
-            href="#services"
-            onClick={(e) => scrollToSection(e, "#services")}
-            className="text-lg font-semibold text-slate-400"
+            href="#sobre"
+            onClick={(e) => scrollToSection(e, "#sobre")}
+            className="text-lg font-medium text-slate-300"
+          >
+            Sobre
+          </a>
+          <a
+            href="#servicos"
+            onClick={(e) => scrollToSection(e, "#servicos")}
+            className="text-lg font-medium text-slate-300"
           >
             Serviços
           </a>
           <a
-            href="#contact"
-            onClick={(e) => scrollToSection(e, "#contact")}
-            className="text-lg font-semibold text-slate-400"
+            href="#contato"
+            onClick={(e) => scrollToSection(e, "#contato")}
+            className="text-lg font-bold text-center bg-white text-[#2575fc] py-3 rounded-full"
           >
-            Contato
+            Falar Conosco
           </a>
         </div>
       )}

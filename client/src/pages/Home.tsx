@@ -2,9 +2,10 @@ import { Navigation } from "@/components/Navigation";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
 import { 
-  Layers, 
-  Code, 
-  Rocket, 
+  Monitor, 
+  Target, 
+  Palette, 
+  Wrench,
   ArrowRight
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -15,117 +16,159 @@ export default function Home() {
     el?.scrollIntoView({ behavior: "smooth" });
   };
 
-  const scrollToServices = () => {
-    const el = document.getElementById("services");
+  const scrollToAbout = () => {
+    const el = document.getElementById("sobre");
     el?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] font-sans selection:bg-[#6366f1] selection:text-white text-white" id="top">
+    <div className="min-h-screen bg-[#0f0f14] font-sans selection:bg-[#6a11cb] selection:text-white text-white" id="top">
       <Navigation />
 
       {/* Hero Section */}
-      <header className="min-h-screen flex flex-col justify-center items-center text-center px-4 relative overflow-hidden">
+      <header className="relative bg-gradient-to-br from-[#6a11cb] to-[#2575fc] text-white pt-48 pb-32 md:pt-56 md:pb-40 text-center px-4 overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20 pointer-events-none">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#6366f1]/20 rounded-full blur-[120px]"></div>
-          <div className="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-[#a855f7]/10 rounded-full blur-[100px]"></div>
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-white/10 blur-[100px] rounded-full"></div>
         </div>
         
         <div className="container mx-auto relative z-10">
           <div className="max-w-4xl mx-auto space-y-8 animate-in fade-in zoom-in duration-700 slide-in-from-bottom-4">
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold leading-[1.1] md:leading-[1.1]">
-              A Revolução <br />
-              <span className="bg-gradient-to-r from-[#6366f1] via-[#ec4899] to-[#a855f7] bg-clip-text text-fill-transparent text-transparent">Digital</span>
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight">
+              Sites Profissionais que Vendem
             </h1>
-            <p className="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto leading-relaxed">
-              Criamos experiências digitais premium que posicionam sua marca no topo.
+            <p className="text-lg md:text-2xl text-white/90 max-w-2xl mx-auto leading-relaxed">
+              Criação de sites modernos, rápidos e prontos para atrair clientes
             </p>
             
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
+            <div className="pt-8">
               <Button 
                 size="lg" 
                 onClick={scrollToContact}
-                className="w-full sm:w-auto text-lg h-14 px-10 bg-white hover:bg-white/90 text-black rounded-full transition-all duration-300 hover:scale-105 active:scale-95"
+                className="text-lg h-14 px-12 bg-white text-[#2575fc] hover:bg-white/90 rounded-full transition-all duration-300 hover:scale-105 active:scale-95 font-bold"
               >
-                Começar Projeto
-              </Button>
-              <Button 
-                variant="outline" 
-                size="lg"
-                onClick={scrollToServices} 
-                className="w-full sm:w-auto text-lg h-14 px-10 border-white/10 bg-white/5 text-white hover:bg-white/10 rounded-full transition-all duration-300 backdrop-blur-sm"
-              >
-                Ver Serviços
+                Falar Conosco
               </Button>
             </div>
           </div>
         </div>
       </header>
 
-      {/* Services Section */}
-      <section id="services" className="py-24 md:py-32 px-[10%]">
+      {/* About Section */}
+      <section id="sobre" className="py-24 md:py-32 px-4 max-w-7xl mx-auto">
         <div className="text-center mb-16 space-y-4">
-          <h2 className="text-4xl md:text-5xl font-bold">O que fazemos</h2>
-          <div className="w-20 h-1 bg-gradient-to-r from-[#6366f1] to-[#a855f7] mx-auto rounded-full"></div>
+          <h2 className="text-4xl md:text-5xl font-bold">Quem Somos</h2>
+          <p className="text-slate-400 text-lg">Profissionalismo, design e resultado</p>
+          <div className="w-20 h-1 bg-gradient-to-r from-[#6a11cb] to-[#2575fc] mx-auto rounded-full"></div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {/* UI/UX */}
-          <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
-            <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
-              <span className="text-white"><Layers className="w-8 h-8" /></span>
-            </div>
-            <h3 className="text-2xl font-bold mb-4">UI / UX Design</h3>
-            <p className="text-slate-400 leading-relaxed text-lg">
-              Interfaces modernas focadas em conversão.
-            </p>
+        <div className="max-w-3xl mx-auto text-center">
+          <p className="text-xl text-slate-300 leading-relaxed">
+            Somos uma agência digital focada em criar sites modernos, rápidos e
+            profissionais para empresas, marcas pessoais e negócios locais.
+            Nosso objetivo é transformar sua presença online em vendas reais.
+          </p>
+        </div>
+      </section>
+
+      {/* Services Section */}
+      <section id="servicos" className="py-24 md:py-32 px-4 bg-[#16161d]">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16 space-y-4">
+            <h2 className="text-4xl md:text-5xl font-bold">Nossos Serviços</h2>
+            <p className="text-slate-400 text-lg">Soluções completas para seu negócio</p>
+            <div className="w-20 h-1 bg-gradient-to-r from-[#6a11cb] to-[#2575fc] mx-auto rounded-full"></div>
           </div>
 
-          {/* Web Dev */}
-          <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
-            <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
-              <Code className="w-8 h-8 text-white" />
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {/* Creation */}
+            <div className="group bg-[#0f0f14] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-all duration-300 hover:-translate-y-2">
+              <div className="w-14 h-14 bg-gradient-to-br from-[#6a11cb] to-[#2575fc] rounded-xl flex items-center justify-center mb-6">
+                <Monitor className="w-7 h-7 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Criação de Sites</h3>
+              <p className="text-slate-400 leading-relaxed">
+                Sites modernos, responsivos e profissionais para qualquer negócio.
+              </p>
             </div>
-            <h3 className="text-2xl font-bold mb-4">Desenvolvimento Web</h3>
-            <p className="text-slate-400 leading-relaxed text-lg">
-              Sites rápidos, profissionais e escaláveis.
-            </p>
-          </div>
 
-          {/* Marketing */}
-          <div className="group bg-white/5 backdrop-blur-md rounded-3xl p-10 border border-white/10 hover:border-white/20 transition-all duration-300 hover:-translate-y-2">
-            <div className="w-16 h-16 bg-gradient-to-br from-[#6366f1] to-[#a855f7] rounded-2xl flex items-center justify-center mb-8 shadow-lg shadow-indigo-500/20">
-              <Rocket className="w-8 h-8 text-white" />
+            {/* Landing Pages */}
+            <div className="group bg-[#0f0f14] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-all duration-300 hover:-translate-y-2">
+              <div className="w-14 h-14 bg-gradient-to-br from-[#6a11cb] to-[#2575fc] rounded-xl flex items-center justify-center mb-6">
+                <Target className="w-7 h-7 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Landing Pages</h3>
+              <p className="text-slate-400 leading-relaxed">
+                Páginas focadas em conversão, vendas e captação de clientes.
+              </p>
             </div>
-            <h3 className="text-2xl font-bold mb-4">Marketing & SEO</h3>
-            <p className="text-slate-400 leading-relaxed text-lg">
-              Tráfego qualificado e crescimento contínuo.
-            </p>
+
+            {/* Design */}
+            <div className="group bg-[#0f0f14] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-all duration-300 hover:-translate-y-2">
+              <div className="w-14 h-14 bg-gradient-to-br from-[#6a11cb] to-[#2575fc] rounded-xl flex items-center justify-center mb-6">
+                <Palette className="w-7 h-7 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Design Profissional</h3>
+              <p className="text-slate-400 leading-relaxed">
+                Visual limpo, elegante e pensado para gerar confiança.
+              </p>
+            </div>
+
+            {/* Support */}
+            <div className="group bg-[#0f0f14] rounded-2xl p-8 border border-white/5 hover:border-white/10 transition-all duration-300 hover:-translate-y-2">
+              <div className="w-14 h-14 bg-gradient-to-br from-[#6a11cb] to-[#2575fc] rounded-xl flex items-center justify-center mb-6">
+                <Wrench className="w-7 h-7 text-white" />
+              </div>
+              <h3 className="text-xl font-bold mb-4">Suporte e Manutenção</h3>
+              <p className="text-slate-400 leading-relaxed">
+                Acompanhamento e ajustes sempre que precisar.
+              </p>
+            </div>
           </div>
         </div>
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="py-24 md:py-32 px-[10%] relative overflow-hidden">
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-indigo-500/5 blur-[150px] pointer-events-none"></div>
-        
+      <section id="contato" className="py-24 md:py-32 px-4 max-w-7xl mx-auto">
         <div className="max-w-4xl mx-auto space-y-16 relative z-10">
           <div className="text-center space-y-4">
-            <h2 className="text-4xl md:text-5xl font-bold">Vamos Conversar</h2>
-            <p className="text-slate-400 text-lg">Conte-nos sobre seu próximo grande projeto.</p>
+            <h2 className="text-4xl md:text-5xl font-bold">Contato</h2>
+            <p className="text-slate-400 text-lg">Solicite seu site agora mesmo</p>
+            <div className="w-20 h-1 bg-gradient-to-r from-[#6a11cb] to-[#2575fc] mx-auto rounded-full"></div>
           </div>
 
-          <div className="bg-white/5 backdrop-blur-xl rounded-[40px] p-8 md:p-12 border border-white/10 shadow-2xl">
+          <div className="max-w-2xl mx-auto bg-[#16161d] rounded-3xl p-8 md:p-12 border border-white/10 shadow-2xl">
             <ContactForm />
+            
+            <div className="mt-12 text-center space-y-6">
+              <p className="text-slate-400">Ou fale direto:</p>
+              <div className="flex flex-wrap justify-center gap-6">
+                <a 
+                  href="https://wa.me/5599985260751" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-[#6a11cb] font-bold hover:underline"
+                >
+                  WhatsApp
+                </a>
+                <a 
+                  href="https://instagram.com/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="text-[#6a11cb] font-bold hover:underline"
+                >
+                  Instagram
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
       <Footer />
 
-      {/* WhatsApp Button */}
+      {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/559984573479" 
+        href="https://wa.me/5599985260751" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-8 right-8 w-16 h-16 bg-[#25d366] text-white rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(37,211,102,0.6)] hover:scale-110 transition-transform duration-300 z-[9999]"

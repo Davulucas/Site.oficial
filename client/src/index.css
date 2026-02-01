@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -14,10 +14,10 @@
   --popover: 240 10% 3.9%;
   --popover-foreground: 0 0% 98%;
   
-  --primary: 243.4 75.4% 58.6%;
+  --primary: 261.2 81.3% 43.1%; /* #6a11cb */
   --primary-foreground: 0 0% 98%;
   
-  --secondary: 271 91% 65%;
+  --secondary: 218.4 96.6% 56.5%; /* #2575fc */
   --secondary-foreground: 0 0% 98%;
   
   --muted: 240 3.7% 15.9%;
@@ -31,7 +31,7 @@
 
   --border: 240 3.7% 15.9%;
   --input: 240 3.7% 15.9%;
-  --ring: 243.4 75.4% 58.6%;
+  --ring: 261.2 81.3% 43.1%;
   
   --radius: 0.5rem;
 }
