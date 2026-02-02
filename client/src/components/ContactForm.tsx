@@ -34,7 +34,7 @@ export function ContactForm() {
 
   const onSubmit = async (data: InsertContactInquiry) => {
     try {
-      const response = await fetch("https://formspree.io/f/xwvbgpdj", {
+      const response = await fetch("https://formspree.io/f/xqelgarg", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

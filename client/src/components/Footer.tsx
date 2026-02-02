@@ -73,7 +73,7 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-center gap-3 text-slate-400">
                 <Send size={18} className="text-[#6a11cb]" />
-                contato@almeidaemoraes.tech
+                almeidaemoraestech@gmail.com
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Phone size={18} className="text-[#6a11cb]" />
