@@ -51,10 +51,10 @@ export function ContactForm() {
   };
 
   return (
-    <div className="bg-white rounded-2xl shadow-xl p-6 md:p-8 lg:p-10 border border-gray-100">
-      <h3 className="text-2xl font-bold text-[#0b1c2d] mb-2">Solicite um Orçamento</h3>
-      <p className="text-gray-500 mb-8">
-        Preencha o formulário abaixo e entraremos em contato em breve.
+    <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12 border border-gray-100">
+      <h3 className="text-3xl font-extrabold text-[#0b1c2d] mb-3 tracking-tight">Solicite um Orçamento</h3>
+      <p className="text-gray-500 text-lg mb-10 leading-relaxed font-medium">
+        Preencha o formulário e nossa equipe entrará em contato em menos de 24 horas.
       </p>
 
       <Form {...form}>

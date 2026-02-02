@@ -34,9 +34,9 @@ export function Navigation() {
         <a 
           href="#" 
           onClick={(e) => scrollToSection(e, '#top')}
-          className="text-xl font-bold tracking-tight text-white"
+          className="text-2xl font-black tracking-tighter text-white uppercase italic"
         >
-          Agência Digital
+          Almeida <span className="text-white/50">&</span> Moraes
         </a>
 
         {/* Desktop Menu */}

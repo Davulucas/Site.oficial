@@ -26,27 +26,27 @@ export default function Home() {
       <Navigation />
 
       {/* Hero Section */}
-      <header className="relative bg-gradient-to-br from-[#6a11cb] to-[#2575fc] text-white pt-48 pb-32 md:pt-56 md:pb-40 text-center px-4 overflow-hidden">
+      <header className="relative bg-gradient-to-br from-[#6a11cb] to-[#2575fc] text-white pt-48 pb-32 md:pt-64 md:pb-48 text-center px-4 overflow-hidden">
         <div className="absolute inset-0 z-0 opacity-20 pointer-events-none">
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-white/10 blur-[100px] rounded-full"></div>
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full h-full bg-white/10 blur-[120px] rounded-full animate-pulse"></div>
         </div>
         
         <div className="container mx-auto relative z-10">
-          <div className="max-w-4xl mx-auto space-y-8 animate-in fade-in zoom-in duration-700 slide-in-from-bottom-4">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight">
-              Sites Profissionais que Vendem
+          <div className="max-w-4xl mx-auto space-y-10 animate-in fade-in zoom-in duration-1000 slide-in-from-bottom-8">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight leading-[1.1] drop-shadow-2xl">
+              Sites Profissionais <br /> que <span className="text-white/80">Vendem</span>
             </h1>
-            <p className="text-lg md:text-2xl text-white/90 max-w-2xl mx-auto leading-relaxed">
-              Criação de sites modernos, rápidos e prontos para atrair clientes
+            <p className="text-xl md:text-2xl lg:text-3xl text-white/90 max-w-3xl mx-auto leading-relaxed font-medium">
+              Criação de sites modernos, rápidos e estrategicamente pensados para o seu negócio
             </p>
             
-            <div className="pt-8">
+            <div className="pt-10">
               <Button 
                 size="lg" 
                 onClick={scrollToContact}
-                className="text-lg h-14 px-12 bg-white text-[#2575fc] hover:bg-white/90 rounded-full transition-all duration-300 hover:scale-105 active:scale-95 font-bold"
+                className="text-lg h-16 px-16 bg-white text-[#2575fc] hover:bg-white/95 rounded-full transition-all duration-500 hover:scale-105 active:scale-95 font-bold shadow-2xl shadow-blue-900/40"
               >
-                Falar Conosco
+                Solicitar Orçamento
               </Button>
             </div>
           </div>
@@ -54,18 +54,16 @@ export default function Home() {
       </header>
 
       {/* About Section */}
-      <section id="sobre" className="py-24 md:py-32 px-4 max-w-7xl mx-auto">
-        <div className="text-center mb-16 space-y-4">
-          <h2 className="text-4xl md:text-5xl font-bold">Quem Somos</h2>
-          <p className="text-slate-400 text-lg">Profissionalismo, design e resultado</p>
-          <div className="w-20 h-1 bg-gradient-to-r from-[#6a11cb] to-[#2575fc] mx-auto rounded-full"></div>
+      <section id="sobre" className="py-32 md:py-48 px-4 max-w-7xl mx-auto">
+        <div className="text-center mb-20 space-y-6">
+          <h2 className="text-5xl md:text-6xl font-extrabold tracking-tight">Quem Somos</h2>
+          <p className="text-slate-400 text-xl font-medium">Excelência, design e resultados de alto impacto</p>
+          <div className="w-24 h-1.5 bg-gradient-to-r from-[#6a11cb] to-[#2575fc] mx-auto rounded-full"></div>
         </div>
 
-        <div className="max-w-3xl mx-auto text-center">
-          <p className="text-xl text-slate-300 leading-relaxed">
-            Somos uma agência digital focada em criar sites modernos, rápidos e
-            profissionais para empresas, marcas pessoais e negócios locais.
-            Nosso objetivo é transformar sua presença online em vendas reais.
+        <div className="max-w-4xl mx-auto text-center">
+          <p className="text-2xl text-slate-300 leading-relaxed font-light">
+            Somos uma agência digital especializada em transformar marcas através de experiências digitais de alto nível. Criamos sites de alta performance, rápidos e com design exclusivo para empresas que não aceitam o comum.
           </p>
         </div>
       </section>
@@ -151,7 +149,7 @@ export default function Home() {
                   WhatsApp
                 </a>
                 <a 
-                  href="https://instagram.com/" 
+                  href="https://www.instagram.com/almeidaemoraes.tech?igsh=MXE2bDRrNjZsZGNiNA==" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-[#6a11cb] font-bold hover:underline"
