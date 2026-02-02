@@ -20,6 +20,8 @@ import { Loader2, Send } from "lucide-react";
 export function ContactForm() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   
+  const [submitted, setSubmitted] = useState(false);
+  
   const form = useForm<InsertContactInquiry>({
     resolver: zodResolver(insertContactInquirySchema),
     defaultValues: {
@@ -43,12 +45,30 @@ export function ContactForm() {
       
       if (response.ok) {
         form.reset();
-        // You might want to show a success toast here
+        setSubmitted(true);
       }
     } catch (error) {
       console.error("Form submission error:", error);
     }
   };
+
+  if (submitted) {
+    return (
+      <div className="bg-white rounded-3xl shadow-2xl p-12 text-center space-y-6 animate-in zoom-in duration-500">
+        <div className="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+          <Send size={40} />
+        </div>
+        <h3 className="text-3xl font-extrabold text-slate-900">Mensagem enviada!</h3>
+        <p className="text-slate-500 text-lg">Em breve entraremos em contato para transformar seu projeto em realidade.</p>
+        <Button 
+          onClick={() => setSubmitted(false)}
+          className="bg-[#6a11cb] hover:bg-[#5a0eb1] text-white rounded-full px-8"
+        >
+          Enviar nova mensagem
+        </Button>
+      </div>
+    );
+  }
 
   return (
     <div className="bg-white rounded-3xl shadow-2xl p-8 md:p-12 border border-gray-100">

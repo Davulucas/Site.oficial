@@ -34,19 +34,27 @@ export default function Home() {
         <div className="container mx-auto relative z-10">
           <div className="max-w-4xl mx-auto space-y-10 animate-in fade-in zoom-in duration-1000 slide-in-from-bottom-8">
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-extrabold tracking-tight leading-[1.1] drop-shadow-2xl">
-              Sites Profissionais <br /> que <span className="text-white/80">Vendem</span>
+              Sites que transformam <br /> visitantes em <span className="text-white/80">clientes</span>
             </h1>
             <p className="text-xl md:text-2xl lg:text-3xl text-white/90 max-w-3xl mx-auto leading-relaxed font-medium">
-              Criação de sites modernos, rápidos e estrategicamente pensados para o seu negócio
+              Design premium, rápido e estrategicamente pensado para gerar vendas reais
             </p>
             
-            <div className="pt-10">
+            <div className="pt-10 flex flex-wrap justify-center gap-6">
               <Button 
                 size="lg" 
                 onClick={scrollToContact}
-                className="text-lg h-16 px-16 bg-white text-[#2575fc] hover:bg-white/95 rounded-full transition-all duration-500 hover:scale-105 active:scale-95 font-bold shadow-2xl shadow-blue-900/40"
+                className="text-lg h-16 px-16 bg-white text-[#2575fc] hover:bg-white/95 rounded-full transition-all duration-500 hover:scale-105 active:scale-95 font-bold shadow-2xl shadow-blue-900/40 hover:shadow-[0_0_30px_rgba(255,255,255,0.3)]"
               >
                 Solicitar Orçamento
+              </Button>
+              <Button 
+                variant="outline"
+                size="lg" 
+                onClick={() => document.getElementById('servicos')?.scrollIntoView({ behavior: 'smooth' })}
+                className="text-lg h-16 px-16 bg-transparent border-2 border-white/30 text-white hover:bg-white/10 rounded-full transition-all duration-500 hover:scale-105 active:scale-95 font-bold backdrop-blur-sm"
+              >
+                Ver Serviços
               </Button>
             </div>
           </div>
@@ -65,6 +73,63 @@ export default function Home() {
           <p className="text-2xl text-slate-300 leading-relaxed font-light">
             Somos uma agência digital especializada em transformar marcas através de experiências digitais de alto nível. Criamos sites de alta performance, rápidos e com design exclusivo para empresas que não aceitam o comum.
           </p>
+        </div>
+      </section>
+
+      {/* Why Choose Us Section */}
+      <section className="py-24 md:py-32 px-4 bg-[#0f0f14] overflow-hidden">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="space-y-8">
+            <div className="space-y-4">
+              <h2 className="text-4xl md:text-6xl font-extrabold tracking-tight">Por que escolher a gente?</h2>
+              <p className="text-slate-400 text-xl font-medium">Hoje você diz o que faz. Agora falta dizer por que VOCÊ.</p>
+              <div className="w-20 h-1.5 bg-gradient-to-r from-[#6a11cb] to-[#2575fc] rounded-full"></div>
+            </div>
+            
+            <div className="space-y-8 pt-4">
+              {[
+                { icon: <ArrowRight className="text-[#6a11cb]" />, title: "Entrega rápida", desc: "Seu projeto no ar com agilidade e qualidade máxima." },
+                { icon: <Target className="text-[#6a11cb]" />, title: "Foco em conversão", desc: "Sites pensados para guiar o cliente até a compra." },
+                { icon: <Monitor className="text-[#6a11cb]" />, title: "Suporte contínuo", desc: "Estamos com você antes, durante e depois do lançamento." }
+              ].map((item, i) => (
+                <div key={i} className="flex gap-6 group hover-elevate p-4 rounded-2xl transition-all duration-300">
+                  <div className="shrink-0 w-12 h-12 bg-[#16161d] rounded-xl flex items-center justify-center border border-white/5 group-hover:border-[#6a11cb]/30 transition-colors">
+                    {item.icon}
+                  </div>
+                  <div>
+                    <h4 className="text-xl font-bold mb-1">{item.title}</h4>
+                    <p className="text-slate-400">{item.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+          
+          <div className="relative">
+            <div className="absolute inset-0 bg-gradient-to-br from-[#6a11cb]/20 to-[#2575fc]/20 blur-[100px] rounded-full"></div>
+            <div className="relative grid grid-cols-1 gap-6">
+              {[
+                { name: "Carlos Mendes", role: "Empresário", text: "Atendimento rápido e site impecável. Superou todas as expectativas." },
+                { name: "Juliana Silva", role: "Arquiteta", text: "Minha landing page começou a gerar contatos no primeiro dia." }
+              ].map((testimonial, i) => (
+                <div key={i} className="bg-[#16161d] p-8 rounded-3xl border border-white/5 hover:border-[#6a11cb]/30 transition-all duration-500 hover:-translate-y-2 shadow-2xl">
+                  <div className="flex gap-1 mb-4">
+                    {[...Array(5)].map((_, i) => <span key={i} className="text-yellow-500">⭐</span>)}
+                  </div>
+                  <p className="text-lg text-slate-300 mb-6 italic">“{testimonial.text}”</p>
+                  <div className="flex items-center gap-4">
+                    <div className="w-12 h-12 bg-gradient-to-br from-[#6a11cb] to-[#2575fc] rounded-full flex items-center justify-center font-bold">
+                      {testimonial.name[0]}
+                    </div>
+                    <div>
+                      <p className="font-bold">{testimonial.name}</p>
+                      <p className="text-sm text-slate-500">{testimonial.role}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </section>
 
