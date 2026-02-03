@@ -22,7 +22,7 @@ export function Footer() {
             </p>
             <div className="flex gap-4">
               <a 
-                href="https://wa.me/559984573479" 
+                href="https://www.instagram.com/almeidaemoraes.tech?igsh=MXE2bDRrNjZsZGNiNA==" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-[#16161d] rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-[#6a11cb]/20 transition-all"
