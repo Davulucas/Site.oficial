@@ -206,7 +206,7 @@ export default function Home() {
               <p className="text-slate-400">Ou fale direto:</p>
               <div className="flex flex-wrap justify-center gap-6">
                 <a 
-                  href="https://wa.me/5555998457347" 
+                  href="https://wa.me/559984573479" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="text-[#6a11cb] font-bold hover:underline"
@@ -231,7 +231,7 @@ export default function Home() {
 
       {/* Floating WhatsApp Button */}
       <a 
-        href="https://wa.me/5555998457347" 
+        href="https://wa.me/559984573479" 
         target="_blank" 
         rel="noopener noreferrer"
         className="fixed bottom-8 right-8 w-16 h-16 bg-[#25d366] text-white rounded-full flex items-center justify-center shadow-[0_0_25px_rgba(37,211,102,0.6)] hover:scale-110 transition-transform duration-300 z-[9999]"

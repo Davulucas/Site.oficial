@@ -22,7 +22,7 @@ export function Footer() {
             </p>
             <div className="flex gap-4">
               <a 
-                href="https://www.instagram.com/almeidaemoraes.tech?igsh=MXE2bDRrNjZsZGNiNA==" 
+                href="https://wa.me/559984573479" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-[#16161d] rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-[#6a11cb]/20 transition-all"
@@ -30,10 +30,10 @@ export function Footer() {
                 <Instagram size={20} />
               </a>
               <a 
-                href="https://wa.me/5555998457347" 
+                href="https://wa.me/559984573479" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="w-10 h-10 bg-[#16161d] rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-[#6a11cb]/20 transition-all"
+                className="w-10 h-10 bg-[#16161d] rounded-lg flex items-center justify-center text-slate-400 hover:text-white hover:bg-[#25d366]/20 transition-all"
               >
                 <Phone size={20} />
               </a>
@@ -77,7 +77,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <Phone size={18} className="text-[#6a11cb]" />
-                (55) 99845-7347
+                (99) 98457-3479
               </li>
               <li className="flex items-center gap-3 text-slate-400">
                 <MapPin size={18} className="text-[#6a11cb]" />
